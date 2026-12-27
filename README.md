@@ -4,7 +4,7 @@ Reproducible R code for Correlation and Selection Stability in High-Dimensional 
 # Correlation and Selection Stability in High-Dimensional Penalized Regression
 
 ## Author
-Francis Okyere
+Francis Okyere and Isaac Adisa
 Department of Statistics, Florida State University, USA
 
 ## Overview
@@ -40,7 +40,7 @@ source("HD_Full_Study_Analysis.R")
 The script automatically downloads the original datasets when required and generates results in HD_results_final_full. For a completely fresh run, use a clean project directory without existing study checkpoints. The complete analysis is computationally intensive.
 
 ## Citation
-Okyere, F. Correlation and Selection Stability in High-Dimensional Penalized Regression: Theory, Simulation, and Real-Data Applications. Manuscript in preparation.
+Okyere, F. and Adisa, I. Correlation and Selection Stability in High-Dimensional Penalized Regression: Theory, Simulation, and Real-Data Applications. Manuscript in preparation.
 
 ## Contact
 https://github.com/francisokyeregh
